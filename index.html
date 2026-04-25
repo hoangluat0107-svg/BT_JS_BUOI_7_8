@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài tập mảng</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Bài tập mảng JS</h2>
+
+    <input type="number" id="txtSo" placeholder="Nhập số">
+    <button onclick="themSo()">Thêm số</button>
+
+    <p id="hienThiMang"></p>
+
+    <div class="accordion">
+
+        <!-- 1 -->
+        <div class="item">
+            <div class="title" onclick="toggle(this)">1. Tổng số dương</div>
+            <div class="content">
+                <div class="hint">💡 Duyệt mảng, nếu > 0 thì cộng</div>
+                <button onclick="tongSoDuong(this)">Tính</button>
+                <div class="output"></div>
+            </div>
+        </div>
+
+        <!-- 2 -->
+        <div class="item">
+            <div class="title" onclick="toggle(this)">2. Đếm số dương</div>
+            <div class="content">
+                <button onclick="demSoDuong(this)">Tính</button>
+                <div class="output"></div>
+            </div>
+        </div>
+
+        <!-- 3 -->
+        <div class="item">
+            <div class="title" onclick="toggle(this)">3. Số nhỏ nhất</div>
+            <div class="content">
+                <button onclick="timMin(this)">Tìm</button>
+                <div class="output"></div>
+            </div>
+        </div>
+
+        <!-- 4 -->
+        <div class="item">
+            <div class="title" onclick="toggle(this)">4. Số dương nhỏ nhất</div>
+            <div class="content">
+                <button onclick="timDuongMin(this)">Tìm</button>
+                <div class="output"></div>
+            </div>
+        </div>
+
+        <!-- 5 -->
+        <div class="item">
+            <div class="title" onclick="toggle(this)">5. Số chẵn cuối</div>
+            <div class="content">
+                <button onclick="timChanCuoi(this)">Tìm</button>
+                <div class="output"></div>
+            </div>
+        </div>
+
+        <!-- 6 -->
+        <div class="item">
+            <div class="title" onclick="toggle(this)">6. Đổi chỗ</div>
+            <div class="content">
+                <input id="viTri1" placeholder="Vị trí 1">
+                <input id="viTri2" placeholder="Vị trí 2">
+                <button onclick="doiCho(this)">Đổi</button>
+                <div class="output"></div>
+            </div>
+        </div>
+
+        <!-- 7 -->
+        <div class="item">
+            <div class="title" onclick="toggle(this)">7. Sắp xếp tăng</div>
+            <div class="content">
+                <button onclick="sapXep(this)">Sắp xếp</button>
+                <div class="output"></div>
+            </div>
+        </div>
+
+        <!-- 8 -->
+        <div class="item">
+            <div class="title" onclick="toggle(this)">8. SNT đầu tiên</div>
+            <div class="content">
+                <button onclick="timSNT(this)">Tìm</button>
+                <div class="output"></div>
+            </div>
+        </div>
+
+        <!-- 9 -->
+        <div class="item">
+            <div class="title" onclick="toggle(this)">9. Đếm số nguyên</div>
+            <div class="content">
+                <button onclick="demSoNguyen(this)">Tính</button>
+                <div class="output"></div>
+            </div>
+        </div>
+
+        <!-- 10 -->
+        <div class="item">
+            <div class="title" onclick="toggle(this)">10. So sánh âm/dương</div>
+            <div class="content">
+                <button onclick="soSanh(this)">So sánh</button>
+                <div class="output"></div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
